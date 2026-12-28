@@ -1,1 +1,24 @@
-body{margin:0;background:#f6f3ec;color:#262626;font:16px/1.65 Arial,sans-serif}a{color:#72571f}header,main,footer{max-width:960px;margin:auto;padding:24px}header{border-bottom:1px solid #c9a561}nav{display:flex;flex-wrap:wrap;gap:10px}nav a{padding:6px 10px}h1,h2{line-height:1.2}h1{font-size:clamp(2rem,5vw,3.4rem)}h2{margin-top:2.5rem}.lead{font-size:1.2rem}.cta{background:#262626;color:#fff;padding:24px;border-left:5px solid #c9a561}.cta a{color:#f0d492}img{max-width:100%;height:auto}footer{border-top:1px solid #c9a561}
+/* Service pages: matches the main site's palette and type. */
+:root{--ivory:#f5f3ef;--paper:#ebe7df;--ink:#1c1a17;--graphite:#4a463f;--gold:#c9a561;--gold-deep:#7a5f2e;--hairline:rgba(28,26,23,.1)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ivory);color:var(--graphite);font:16px/1.7 Inter,-apple-system,BlinkMacSystemFont,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--gold-deep)}
+img{max-width:100%;height:auto}
+header,main,footer{max-width:880px;margin:0 auto;padding:24px}
+header{border-bottom:1px solid var(--hairline)}
+header>a{font:500 1.35rem/1.3 'Cormorant Garamond',Georgia,serif;color:var(--ink);text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:14px}
+nav a{padding:4px 0;font-size:.72rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--graphite);text-decoration:none}
+nav a:hover{color:var(--gold-deep);text-decoration:underline}
+main{padding-top:48px;padding-bottom:64px}
+main>p:first-child{margin:0 0 12px;font-size:.72rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;color:var(--ink);text-wrap:balance}
+h1{font-size:clamp(2.3rem,5.5vw,3.8rem);line-height:1.08;margin:0 0 24px}
+h2{font-size:clamp(1.6rem,3vw,2.1rem);line-height:1.2;margin:48px 0 10px;padding-top:28px;border-top:1px solid var(--hairline)}
+h3{font-size:1.35rem;margin:24px 0 4px}
+.lead{font-size:1.1rem;line-height:1.75;color:var(--ink);margin:0 0 16px}
+.cta{margin-top:56px;padding:32px;background:var(--ink);color:var(--ivory)}
+.cta h2{margin:0 0 8px;padding:0;border:0;color:var(--ivory)}
+.cta a{color:var(--gold)}
+footer{border-top:1px solid var(--hairline);font-size:.85rem}
+:focus-visible{outline:2px solid var(--gold-deep);outline-offset:3px}
